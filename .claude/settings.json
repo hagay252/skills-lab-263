@@ -3,5 +3,8 @@
     "allow": [
       "Bash(python -)"
     ]
+  },
+  "enabledPlugins": {
+    "skill-creator@claude-plugins-official": true
   }
 }
